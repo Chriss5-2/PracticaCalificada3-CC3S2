@@ -1,0 +1,197 @@
+commit b63241022a6a916cb5493a859e895e2f0defcc18
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 09:16:33 2025 +0000
+
+    Agregando evidencias de Sprint 2
+
+commit d13ab850405081f7f0871a8369e12750f9626f8e
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 04:02:36 2025 -0500
+
+    Actualizando el acceso de secretos
+
+commit 6bf88d1f379d82e0f8052b40e33591f8c88cc33d
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 04:00:10 2025 -0500
+
+    Actualizando el acceso de secretos
+
+commit 90c4fb0f94eff6032f8053ff360a63e4b604a512
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:57:04 2025 -0500
+
+    Modificando requirements.txt para dependencias sin versiones especificas
+
+commit 8a1b670a55554b9543fd703f896d8f71b528b716
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:53:14 2025 -0500
+
+    Corrigiendo path del entorno virtual
+
+commit df3b4ea31c5418a33d5d66998fc9034024ef6d41
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:50:31 2025 -0500
+
+    Creando usos para Windows y Linux
+
+commit 3011f2fe7abf4195156a42c4f548f6642854a7e3
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:46:08 2025 -0500
+
+    Creando pipeline inicial
+
+commit eac0c67ac9f9399bd772fef4d5fff7630cd99d07
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:38:36 2025 -0500
+
+    Generando pruebas con paramterize y fixture
+
+commit 032b35a09b3f7179d9cd2839682fd19e3f8b7ecd
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:38:16 2025 -0500
+
+    Agregando fixture a las pruebas
+
+commit 471187bfaf395905469125790bf5312f5dceb480
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:37:24 2025 -0500
+
+    Agregando pytest a requirements.txt
+
+commit 90977b177f922a3339d4f7c773e5f5ddbe499c0a
+Author: Chriss5-2 <christiangiovannixd@gmail.com>
+Date:   Tue Nov 11 03:36:54 2025 -0500
+
+    Actualizando Makefile con los scripts del Sprint 2
+
+commit 01fef38c4a374a6a8f0d6506ce48f8e9ec3e0f12
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 07:51:01 2025 +0000
+
+    Creando pipeline
+
+commit cf2413ebb4762ee6e3deca95410962304656998e
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 07:50:48 2025 +0000
+
+    Actualizando Makefile
+
+commit c47a433b18fe8d234f26a49b0f1885eccff96610
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 07:43:22 2025 +0000
+
+    Actualizando snapshot con issues del sprint 2
+
+commit 5b0374d38ad9fcf31e018ca0862ef170beb5b065
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 07:10:36 2025 +0000
+
+    Agregando campo block_time en el dashboard y kanban
+
+commit a17e202173450173cad2ea2531f326fbdddead2f
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 06:08:55 2025 +0000
+
+    Modificando snapshot actual con blocktime field
+
+commit 80b9c210651dde0d3e4c61660405cfb4cb2cbcab
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 06:08:34 2025 +0000
+
+    Modificando snapshot de prueba
+
+commit ac69b123687532ded6981116514f61b7a54ffa37
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:40:21 2025 +0000
+
+    Modificando extract_metrics.py para que recolecte todos los campos necesarios
+
+commit 1ba6e3dbbab0909609a4f3c84cf704c0aae9e73d
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:39:46 2025 +0000
+
+    Excluyendo pycache
+
+commit cbc7f5d572a145d914be7d5034020aa9ef76acc0
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:38:56 2025 +0000
+
+    Agregando libreria de lectura de metricas recolectadas
+
+commit 6e96663480b1b2b9ac935f71c69a5a0129d49708
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:38:31 2025 +0000
+
+    Agregando dashboard con streamlit
+
+commit 16a7ecd4b7a74d07ed2277b84cd59a3dba9ff081
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:38:14 2025 +0000
+
+    Agregando dashboard con fastapi
+
+commit d6dd3c324a3a9eace329ec3e7ae3bb9d368882d0
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:37:32 2025 +0000
+
+    Agregando requerimientos para el proyecto
+
+commit 917c37dcb6a71c3f9acc7879e0ee53aa16465a34
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:36:45 2025 +0000
+
+    Modificando gitignore
+
+commit bd1fbe75aecc1a57c52674985a52dde09f592e4e
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Tue Nov 11 05:36:18 2025 +0000
+
+    Agregando gitignore
+
+commit 68f16e0f89214750db58709ae9c7fe461f3a40df
+Merge: 7aeb32c ac1e5fb
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 04:40:24 2025 -0500
+
+    Merge pull request #10 from Grupo2-CC3S2/initial_kanban-luna
+    
+    Agregando segunda parte del sprint 1
+
+commit 7aeb32c775cc27797b2e0d752aed0a8d97545080
+Merge: a955ef1 ad1905e
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 04:38:26 2025 -0500
+
+    Merge pull request #9 from Grupo2-CC3S2/brach-yorklin
+    
+    Agregando primera parte del sprint 1
+
+commit ac1e5fb5b4354fdd24a930020f65567337d8563c
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:32:01 2025 +0000
+
+    Agregando comparación de estado de issues según cada integrante
+
+commit f554e6a8ef3282758faa38e50b8f8b91b179eecd
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:31:05 2025 +0000
+
+    Agregando comparaciones de estimaciones por issues de cada integrante
+
+commit 140950e8a7ccbb95311de7e634fc659e30cb71d5
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:30:32 2025 +0000
+
+    Agregando resultado del Burn Up del proyecto Kanban
+
+commit 7a1a65a71d45dccbf109920f0041258de5dd1b18
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:30:01 2025 +0000
+
+    Agregando evidencia de creación de tablero kanban para el sprint 1 con los campos solicitados
+
+commit a955ef14ac8dc4e1dded5f5baef1c52d1bea4938
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 3 21:03:32 2025 -0500
+
+    Initial commit

@@ -1,0 +1,29 @@
+commit ac1e5fb5b4354fdd24a930020f65567337d8563c
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:32:01 2025 +0000
+
+    Agregando comparación de estado de issues según cada integrante
+
+commit f554e6a8ef3282758faa38e50b8f8b91b179eecd
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:31:05 2025 +0000
+
+    Agregando comparaciones de estimaciones por issues de cada integrante
+
+commit 140950e8a7ccbb95311de7e634fc659e30cb71d5
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:30:32 2025 +0000
+
+    Agregando resultado del Burn Up del proyecto Kanban
+
+commit 7a1a65a71d45dccbf109920f0041258de5dd1b18
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 10 09:30:01 2025 +0000
+
+    Agregando evidencia de creación de tablero kanban para el sprint 1 con los campos solicitados
+
+commit a955ef14ac8dc4e1dded5f5baef1c52d1bea4938
+Author: Christian Luna Jaramillo <65150753+Chriss5-2@users.noreply.github.com>
+Date:   Mon Nov 3 21:03:32 2025 -0500
+
+    Initial commit
